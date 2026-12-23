@@ -27,7 +27,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract Android project
-        run: unzip -q 4K_Quality_Enhancer_Android_Project.zip -d app-source
+        run: unzip -q 4K_Quality_Enhancer_Android_Project_WITH_ICON.zip -d app-source
 
       - name: Build APK
         working-directory: app-source
